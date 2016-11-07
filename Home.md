@@ -30,6 +30,11 @@ db.serialize(function () {
 });
 ```
 
+```
+git update-index --assume-unchanged apiKey.js
+git update-index --no-assume-unchanged apiKey.js
+```
+
 #### References
 - [How to Read the Manifest (Reference)](https://www.bungie.net/en-US/Clan/Post/39966/105901734/0/0)
 - [Global Variables in Node.js](http://www.hacksparrow.com/global-variables-in-node-js.html)
